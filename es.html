@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://beans-broadsides.com/og.jpg"><meta property="og:url" content="https://beans-broadsides.com/es.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preload" href="fonts/buccaneer.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#game">Ir al contenido</a>
@@ -22,7 +22,7 @@
   <div class="intro">
     <h1><img src="img/logo.webp" width=1600 height=651 alt="Beans &amp; Broadsides" class="logo"></h1>
     <p>Levanta el muro. Hunde a los piratas. Dispara a su capitán con un cañón.</p>
-    <div class="row"><a class="btn gold play" data-get="Disponible en Google Play">Muy pronto en Google Play</a><a class="btn red" href="#trailer">Ver el tráiler</a></div>
+    <div class="row"><a class="btn gold play" data-get="Disponible en Google Play">Muy pronto en Google Play</a></div>
   </div>
   <img src="img/edward.webp" width=810 height=915 alt="" class="edward">
   <svg class="edge" viewBox="0 0 1600 88" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V60Q50 -8 100 60Q150 -18 200 60Q250 -8 300 60Q350 -18 400 60Q450 -8 500 60Q550 -18 600 60Q650 -8 700 60Q750 -18 800 60Q850 -8 900 60Q950 -18 1000 60Q1050 -8 1100 60Q1150 -18 1200 60Q1250 -8 1300 60Q1350 -18 1400 60Q1450 -8 1500 60Q1550 -18 1600 60V200H0Z" fill="#ffc420" stroke="#20122e" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
@@ -33,10 +33,6 @@
   <div class="beat"><div class="frame t1"><video class="loop" muted loop playsinline preload="none" poster="video/battle.jpg" width="960" height="540" aria-hidden="true"><source src="video/battle.mp4" type="video/mp4"></video></div><div><h3>Dispara primero</h3><p>Toca el mar y todos los cañones de tu isla disparan allí. Apunta un poco por delante: los barcos no se paran, y sus balas tampoco.</p></div></div>
   <div class="beat flip"><div class="frame t2"><video class="loop" muted loop playsinline preload="none" poster="video/build.jpg" width="960" height="540" aria-hidden="true"><source src="video/build.mp4" type="video/mp4"></video></div><div><h3>Tapa el agujero</h3><p>Piedra a piedra, contra la mecha. Cierra el muro alrededor de un fuerte antes de que se acabe el tiempo o perderás la isla.</p></div></div>
   <div class="beat"><div class="frame t3"><video class="loop" muted loop playsinline preload="none" poster="video/toss.jpg" width="960" height="540" aria-hidden="true"><source src="video/toss.mp4" type="video/mp4"></video></div><div><h3>Devuelve al capitán</h3><p>Gana un nivel y su capitán se marcha en cañón dragón. Las ballenas lo rebotan, las gaviotas lo llevan y tres raciones de frijoles hacen el resto.</p></div></div>
-</section>
-<section class="plum" id="trailer"><svg class="edge" viewBox="0 0 1600 88" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V60Q50 -8 100 60Q150 -18 200 60Q250 -8 300 60Q350 -18 400 60Q450 -8 500 60Q550 -18 600 60Q650 -8 700 60Q750 -18 800 60Q850 -8 900 60Q950 -18 1000 60Q1050 -8 1100 60Q1150 -18 1200 60Q1250 -8 1300 60Q1350 -18 1400 60Q1450 -8 1500 60Q1550 -18 1600 60V200H0Z" fill="#3a1c5c" stroke="#20122e" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
-  <h2>Míralo en acción</h2>
-  <div class="frame cinema"><video id="film" playsinline preload="none" poster="video/trailer.jpg" width="1600" height="900"><source src="video/trailer.mp4" type="video/mp4"></video><button class="go" type="button" aria-label="Reproducir el tráiler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9L6 21z"/></svg></button></div>
 </section>
 <section class="teal"><svg class="edge" viewBox="0 0 1600 88" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V60Q50 -8 100 60Q150 -18 200 60Q250 -8 300 60Q350 -18 400 60Q450 -8 500 60Q550 -18 600 60Q650 -8 700 60Q750 -18 800 60Q850 -8 900 60Q950 -18 1000 60Q1050 -8 1100 60Q1150 -18 1200 60Q1250 -8 1300 60Q1350 -18 1400 60Q1450 -8 1500 60Q1550 -18 1600 60V200H0Z" fill="#1fc8b4" stroke="#20122e" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
   <div class="head"><div><h2>Cinco mundos, veinte niveles</h2><p>Cada mar se defiende a su manera.</p></div><div class="arrows"><button type="button" data-go="-1" aria-label="Mundo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-go="1" aria-label="Mundo siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
@@ -51,12 +47,6 @@
   <h2>Sus jefes</h2>
   <ul class="bosses"><li><img src="img/k6.webp" width=320 height=249 alt="" loading="lazy"><h3>El temible buque insignia</h3></li><li><img src="img/k15.webp" width=284 height=344 alt="" loading="lazy"><h3>El nido pirata</h3></li><li><img src="img/k8.webp" width=320 height=224 alt="" loading="lazy"><h3>El Holandés Errante</h3></li><li><img src="img/k7.webp" width=320 height=219 alt="" loading="lazy"><h3>El acorazado</h3></li><li><img src="img/k16.webp" width=267 height=345 alt="" loading="lazy"><h3>La serpiente marina</h3></li><li><img src="img/k9.webp" width=286 height=345 alt="" loading="lazy"><h3>El kraken</h3></li></ul>
 </section>
-<section class="toss">
-  <div class="tosshead"><h2>Venga, dispáralo tú</h2><p>Mantén pulsado para cargar y suelta para disparar. Toca en el aire para darle frijoles.</p></div>
-  <canvas id="sea" aria-hidden="true"></canvas>
-  <output id="far">0 m</output><span id="best" data-l="Récord"></span>
-  <button class="btn gold" id="fire" type="button" data-load="Mantén para cargar" data-beans="¡Frijoles!" data-mine="¡Mío!" data-again="Otra vez">Mantén para cargar</button>
-</section>
 <section class="red"><svg class="edge" viewBox="0 0 1600 88" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V60Q50 -8 100 60Q150 -18 200 60Q250 -8 300 60Q350 -18 400 60Q450 -8 500 60Q550 -18 600 60Q650 -8 700 60Q750 -18 800 60Q850 -8 900 60Q950 -18 1000 60Q1050 -8 1100 60Q1150 -18 1200 60Q1250 -8 1300 60Q1350 -18 1400 60Q1450 -8 1500 60Q1550 -18 1600 60V200H0Z" fill="#ff4f3f" stroke="#20122e" stroke-width="5" vector-effect="non-scaling-stroke"/></svg>
   <div class="two"><div><h2>Lo que no vas a encontrar</h2><ul class="no"><li>Anuncios</li><li>Compras</li><li>Cuentas</li><li>Wifi obligatorio</li></ul></div><div><h2>Lo que tienes a cambio</h2><ul class="yes"><li>Dos jugadores a la vez en un solo teléfono, isla contra isla</li><li>Una isla nueva cada día, la misma para todos</li><li>Modo sin fin, 21 cartas del capitán y un taller lleno de mejoras</li><li>Fácil, normal o difícil, con una sola mano, izquierda o derecha</li></ul></div></div>
 </section>
@@ -66,6 +56,6 @@
   <div class="foot"><a href="privacy.html">Privacidad</a><a href="imprint.html">Aviso legal</a><a href="mailto:support@clauss.tech">support@clauss.tech</a><span>© 2026 Matthias Clauß. Google Play es una marca de Google LLC.</span></div>
 </footer>
 <script src="config.js"></script>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>
