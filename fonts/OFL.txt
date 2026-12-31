@@ -1,14 +1,10 @@
-BuccaneerDisplay-Bold.ttf is a modified version of the font Skranji Bold (turned Spanish question and exclamation
-marks), renamed as the license asks for. It is licensed under the SIL Open Font License below.
-CutlassSans-Black.ttf is a modified version of the font Londrina Solid Black (clearer exclamation marks), renamed as the
-license asks for.
-
-Copyright (c) 2012, Font Diner (www.fontdiner.com), with Reserved Font Name "Skranji".
-Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name "Londrina Solid"
+Cinzel-Bold.ttf and Cinzel-Black.ttf: Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+AlegreyaSans-Bold.ttf and AlegreyaSans-ExtraBold.ttf: Copyright 2013 The Alegreya Sans Project Authors
+(https://github.com/huertatipografica/Alegreya-Sans)
 
 Both fonts are licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------
