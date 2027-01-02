@@ -35,7 +35,7 @@ section{padding:var(--gap) var(--pad)}
 
 .story{padding-top:clamp(48px,6vw,96px)}
 .film{position:relative;margin-top:clamp(28px,4vw,60px)}
-.film video{width:100%;aspect-ratio:1280/576;background:#000;object-fit:contain}
+.film video{width:100%;aspect-ratio:1920/876;background:#000;object-fit:contain}
 .start{position:absolute;inset:0;display:grid;place-items:center;width:100%}.start[hidden]{display:none}
 .start svg{width:clamp(68px,8vw,118px);padding:clamp(16px,2vw,28px);border-radius:50%;background:var(--brass);fill:#22140a;box-shadow:0 6px 30px #000a;transition:background .15s}.start:hover svg{background:#edc173}
 
